@@ -1,0 +1,90 @@
+@font-face {
+    font-family: horror;
+    src: url();
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+div{
+    background-color: white;
+    margin: 5px;
+    padding: 10px;
+    font-weight: 300;
+}
+#firstSection{
+      height: auto;
+      width: auto;
+      background-color: rgb(11, 62, 68);
+      text-align: center;
+      margin: 0px;
+      align-items: center;
+      padding: 70px;     
+}
+#secondSection{
+    height: auto;
+    width: auto;
+    text-align: center;
+    padding: 5px;
+    background-color: rgb(244, 221, 221);
+    padding-left: 100px;
+    padding-right: 100px;
+    margin: 0px;
+}
+#oneSection{
+    background: white;
+    color:black;
+    padding: 5px;
+    height: 150px;
+    padding: 30px;
+    margin: 15px;
+   
+}
+#twoSection{
+    background: rgb(163, 221, 242);
+    color:black;
+    padding: 5px;
+    height: auto;
+    padding: 30px;
+    margin: 15px;
+   
+}
+
+#threeSection{
+    background: rgb(219, 224, 126);
+    color:black;
+    padding: 5px;
+    height: auto;
+    padding: 30px;
+    margin: 15px;
+}
+#fourSection{
+    background: rgb(202, 155, 246);
+    color:black;
+    padding: 5px;
+    height: auto;
+    padding: 30px;
+    margin: 15px;
+}
+#fiveSection{
+    background: rgb(150, 238, 179);
+    color:black;
+    padding: 5px;
+    height: auto;
+    padding: 30px;
+    margin: 15px;
+}
+#footer{
+      height: auto;
+      width: auto;
+      background-color: rgb(11, 62, 68);
+      text-align: center;
+      margin: 0px;
+      align-items: center;
+      padding: 20px;     
+}
